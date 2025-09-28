@@ -1,0 +1,157 @@
+<!doctype html><html lang='no'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>London – Dagsplan (iOS)</title>
+<link rel='manifest' href='manifest.json'>
+<meta name='apple-mobile-web-app-capable' content='yes'>
+<meta name='apple-mobile-web-app-status-bar-style' content='default'>
+<link rel='apple-touch-icon' href='icons/icon-152.png'>
+<style>
+:root { --bg:#fff; --fg:#111; --muted:#666; --accent:#0b57d0; --card:#f6f7f9; }
+* { box-sizing:border-box; -webkit-tap-highlight-color: transparent; }
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.35}
+header{position:sticky;top:0;padding:12px 16px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid #eee;z-index:10}
+h1{margin:0;font-size:20px}
+.container{padding:14px;max-width:860px;margin:0 auto}
+.day{background:var(--card);border:1px solid #eee;border-radius:14px;padding:12px;margin:12px 0}
+.day h2{margin:0 0 8px 0;font-size:18px}
+.item{background:#fff;border:1px solid #eee;border-radius:12px;padding:10px;margin:8px 0}
+.meta{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.title{font-weight:600;margin:6px 0}
+.links{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
+a.btn{text-decoration:none;padding:8px 10px;border-radius:10px;background:var(--accent);color:#fff;font-size:13px}
+details{margin-top:8px}
+details summary{cursor:pointer;color:#333;font-size:13px}
+footer{color:#888;font-size:12px;text-align:center;padding:24px 0 40px}
+.badge{display:inline-block;font-size:11px;color:#fff;background:#888;padding:2px 8px;border-radius:999px;margin-left:6px}
+.time{font-variant-numeric:tabular-nums}
+.livebox{background:#fff;border:1px dashed #bbb;border-radius:10px;padding:10px;margin-top:8px}
+.livebox a{display:block;margin:4px 0 0 0;font-size:13px}
+.subtle{color:#555;font-size:12px;margin:4px 0 0 0}
+.factpair{display:grid;grid-template-columns:1fr;gap:6px}
+</style>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js').catch(function(e){});
+}
+</script>
+</head><body><header><h1>London – Dagsplan (iOS)</h1></header>
+<div class='container'>
+<section class='day'><h2>Mandag 29.09</h2>
+<details class='livebox'><summary>🚇 Live Tube / linjestatus & rutevalg</summary>
+<a href='https://tfl.gov.uk/plan-a-journey/results?from=Heathrow%20Terminal%203&to=Russell%20Square%20Underground%20Station&mode=tube'>• Tube: Piccadilly – Heathrow T3 → Russell Square</a>
+<a href='https://www.google.com/maps/dir/?api=1&destination=Covent%20Garden&travelmode=walking&origin=Russell%20Square&waypoints=The%20Post%20Building%20Roof%20Garden%7CNeal%27s%20Yard'>• Gå: Russell Square → Post Building → Neal’s Yard → Covent Garden</a>
+<a href='http://maps.apple.com/?daddr=Covent%20Garden&dirflg=w'>• (Apple Maps) Gå til Covent Garden</a>
+</details>
+<div class='item'>
+<div class='meta'><span class='time'>14:05</span><span class='badge'>Transport</span></div>
+<div class='title'>Ankomst Heathrow T3</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Ankomst%20Heathrow%20T3'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Terminal 3 åpnet i 1961 (som ‘Oceanic’).</div></details>
+<details><summary>ℹ️ Mer</summary><div>Piccadilly-linjen har direkteforbindelse fra Heathrow til sentrum.</div></details>
+</div>
+</div>
+<div class='item'>
+<div class='meta'><span class='time'>~15:45</span><span class='badge'>Hotell</span></div>
+<div class='title'>President Hotel</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=President%20Hotel'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Ligger i Bloomsbury, kjent for litteratur og universitetene.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Russell Square stasjon (Piccadilly) er 3–4 min gange unna.</div></details>
+</div>
+</div>
+<div class='item'>
+<div class='meta'><span class='time'>20:00</span><span class='badge'>Restaurant</span></div>
+<div class='title'>Joe Allen (Covent Garden)</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Joe%20Allen%20%28Covent%20Garden%29'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Teaterrestaurant etablert i 1977 i London.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Kjent for amerikansk brasserimat og etter-show-stemning.</div></details>
+</div>
+</div>
+</section>
+<section class='day'><h2>Tirsdag 30.09</h2>
+<details class='livebox'><summary>🚇 Live Tube / linjestatus & rutevalg</summary>
+<a href='https://www.google.com/maps/dir/?api=1&destination=Outernet%20London&travelmode=walking&origin=The%20British%20Museum%2C%20Great%20Russell%20St'>• Gå: British Museum → Outernet</a>
+</details>
+<div class='item'>
+<div class='meta'><span class='time'>10:00–12:30</span><span class='badge'>Severdighet</span></div>
+<div class='title'>British Museum</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=British%20Museum'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Grunnlagt i 1753, åpent 1759.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Rosettasteinen er en av hovedattraksjonene.</div></details>
+</div>
+</div>
+<div class='item'>
+<div class='meta'><span class='time'>18:00–19:30</span><span class='badge'>Restaurant</span></div>
+<div class='title'>Wagamama Victoria</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Wagamama%20Victoria'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Kjent for ramen og katsu curry.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Rett ved Victoria stasjoner.</div></details>
+</div>
+</div>
+</section>
+<section class='day'><h2>Onsdag 01.10</h2>
+<details class='livebox'><summary>🚇 Live Tube / linjestatus & rutevalg</summary>
+<a href='https://tfl.gov.uk/plan-a-journey/results?from=President%20Hotel%2C%2056-60%20Guildford%20Street%2C%20London&to=London%20Euston%20Station&mode=tube'>• Gå/Tube: Hotel → Euston (kortest)</a>
+</details>
+<div class='item'>
+<div class='meta'><span class='time'>12:00–12:25</span><span class='badge'>Transport</span></div>
+<div class='title'>Tog til Watford Junction</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Tog%20til%20Watford%20Junction'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Raskeste tog ofte London Northwestern/Overground.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Hyppige avganger i rushtid.</div></details>
+</div>
+</div>
+<div class='item'>
+<div class='meta'><span class='time'>14:00–18:00</span><span class='badge'>Aktivitet</span></div>
+<div class='title'>Warner Bros. Studio Tour London</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Warner%20Bros.%20Studio%20Tour%20London'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Originale sett, rekvisitter og effekter.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Sett av minst 3–4 timer inne.</div></details>
+</div>
+</div>
+</section>
+<section class='day'><h2>Torsdag 02.10</h2>
+<details class='livebox'><summary>🚇 Live Tube / linjestatus & rutevalg</summary>
+<a href='https://www.google.com/maps/dir/?api=1&destination=The%20Garden%20at%20120%2C%20120%20Fenchurch%20St&travelmode=walking&origin=St%20Alphage%20Garden%20London%20Wall'>• Gå: City-rute – Roman Wall → Garden at 120</a>
+</details>
+<div class='item'>
+<div class='meta'><span class='time'>10:30–11:30</span><span class='badge'>Severdighet</span></div>
+<div class='title'>Tate Modern</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Tate%20Modern'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Museet ligger i Bankside Power Station.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Gratis inngang til samlingen.</div></details>
+</div>
+</div>
+<div class='item'>
+<div class='meta'><span class='time'>15:30–18:30</span><span class='badge'>Teater</span></div>
+<div class='title'>Les Misérables – Sondheim Theatre</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Les%20Mis%C3%A9rables%20%E2%80%93%20Sondheim%20Theatre'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Klassiker på West End siden 1985.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Anbefalt å ankomme 30–45 min før.</div></details>
+</div>
+</div>
+</section>
+<section class='day'><h2>Fredag 03.10</h2>
+<details class='livebox'><summary>🚇 Live Tube / linjestatus & rutevalg</summary>
+<a href='https://tfl.gov.uk/plan-a-journey/results?from=Russell%20Square%20Underground%20Station&to=Heathrow%20Terminal%203&mode=tube'>• Tube: Russell Square → Heathrow T3 (Piccadilly)</a>
+</details>
+<div class='item'>
+<div class='meta'><span class='time'>09:15–10:00</span><span class='badge'>Praktisk</span></div>
+<div class='title'>Frokost og utsjekk</div>
+<div class='links'><a class='btn' href='https://www.google.com/maps/search/?api=1&query=Frokost%20og%20utsjekk'>Åpne i Google Maps</a></div>
+<div class='factpair'>
+<details><summary>ℹ️ Fakta</summary><div>Bagasje kan lagres i resepsjon.</div></details>
+<details><summary>ℹ️ Mer</summary><div>Planlegg retur til Heathrow i god tid.</div></details>
+</div>
+</div>
+</section>
+<footer>Tips: Åpne i Safari → Del → Legg til på Hjem-skjerm. Walking-lenker bruker Google Directions + Apple Maps fallback.</footer>
+</div></body></html>
